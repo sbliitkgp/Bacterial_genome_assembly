@@ -12,7 +12,7 @@ import seaborn as sns
 import re
 import os
 
-base_dir = '/home/sayak/genome_analysis/salt_tolerance'
+base_dir = '/home/salt_tolerance'
 
 files = [
     'Salt_stress_Rep1.csv',
