@@ -65,11 +65,11 @@ background_genes = bsu_lists.explode().tolist()
 ref_strain_list = ref_strains.strip().split(';')
 query_strain_mod = query_strain.replace("_", " ")
 
-strain_labels = {
-    'Bacillus_subtilis_subsp._subtilis_NCIB_3610': 'NCIB',
-    'Bacillus_stercoris_LJBS06': 'LJB',
-    'Bacillus_stercoris_BS21': 'BS'
-}
+def extract_strain_name(full_name):
+    pattern = r'^[A-Z][a-z]+_[a-z]+_(?:subsp\.?_[a-z]+_)?'
+    return re.sub(pattern, '', full_name)
+
+strain_labels = {s: extract_strain_name(s) for s in ref_strain_list}
 
 pos_sets = [set(dnds_df[dnds_df[strain] > 0]['Gene']) for strain in ref_strain_list]
 neg_sets = [set(dnds_df[dnds_df[strain] < 0]['Gene']) for strain in ref_strain_list]
