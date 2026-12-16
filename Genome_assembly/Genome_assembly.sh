@@ -37,11 +37,11 @@ locus_tag="DMSS"             # Locus tag prefix
 
 # For prediction of metabolic capabilities
 # Refer to https://github.com/takaram/kofam_scan
-exec_annot_dir="/home/sayak/kofamscan/bin/kofam_scan-1.3.0"    # Path to directory containing the exec_annotation of KofamScan
-profile_dir="/home/sayak/kofamscan/db/profiles"                # Path to KOfam profiles downloaded
-ko_list_path="/home/sayak/kofamscan/db/ko_list"                # Path to KO list of KOfam
-hmmsearch_path="/opt/anaconda3/envs/sayak/bin/hmmsearch"       # Path to hmmsearch executable
-parallel_path="/opt/anaconda3/envs/sayak/bin/parallel"         # Path to parallel package from GNU (can be /usr/bin/parallel if set globally)
+exec_annot_dir="/home/kofamscan/bin/kofam_scan-1.3.0"    # Path to directory containing the exec_annotation of KofamScan
+profile_dir="/home/kofamscan/db/profiles"                # Path to KOfam profiles downloaded
+ko_list_path="/home/kofamscan/db/ko_list"                # Path to KO list of KOfam
+hmmsearch_path="/opt/anaconda3/envs/user/bin/hmmsearch"       # Path to hmmsearch executable
+parallel_path="/opt/anaconda3/envs/user/bin/parallel"         # Path to parallel package from GNU (can be /usr/bin/parallel if set globally)
 
 # For phylogenetic inference:
 outgroups="GCF_000015785.2;GCF_006094295.1"     # What to keep as outgroup for generating rooted tree? Can enter multiple RefSeq IDs (separated by ;)
