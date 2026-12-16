@@ -6,7 +6,7 @@ suppressPackageStartupMessages({
   library(ggpubr)
 })
 
-setwd('/home/sayak/genome_analysis/salt_tolerance')
+setwd('/home/salt_tolerance')
 df <- read.csv('Estimated_parameter_values.csv')
 
 df <- df %>% 
@@ -185,7 +185,7 @@ analyze_and_plot(
   prefix = "Max_biomass"
 )
 
-# 3. Inverse lag time
+# 3. Inverse of lag time
 analyze_and_plot(
   data = df, 
   var_name = "L_fit_inv", 
