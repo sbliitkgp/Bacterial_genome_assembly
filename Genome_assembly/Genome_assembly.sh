@@ -13,7 +13,7 @@ export PYTHONWARNINGS="ignore"
 
 ## Input files--------------------------------------------------------------------------------------------------------------------------------------------------------
 
-base_dir="/home/sayak/genome_analysis"                       # Base directory
+base_dir="/home/genome_analysis"                       # Base directory
 scripts_dir="$base_dir/scripts"                              # Directory containing all the scripts
 
 strain_name="DMSS5"                                          # Name of strain whose genome has been sequenced (without spaces)
@@ -25,15 +25,15 @@ strain_taxa="Bacillus subtilis;Bacillus stercoris;Bacillus inaquosorum;Bacillus 
 short_for_reads="$base_dir/illumina_reads/DMSS5_illu_for.fq"     # Forward reads from Illumina
 short_rev_reads="$base_dir/illumina_reads/DMSS5_illu_rev.fq"     # Reverse reads from Illumina
 ont="$base_dir/nanopore_reads/DMSS5_nanopore_raw.fastq"          # Reads from Nanopore
-cores="16"                 # Number of CPU cores for parallel processing
+cores="16"                                                       # Number of CPU cores for parallel processing
 
-progMedusa="/home/sayak/medusa"         # Path to the MeDuSa directory
-baktadb="/home/sayak/db"                # Path to the Bakta database
+progMedusa="/home/medusa"         # Path to the MeDuSa directory
+baktadb="/home/db"                # Path to the Bakta database
 
 # Annotation details
 # Assuming that you have registered the following details in NCBI/ENA
-bioproject="PRJNA123456"
-locus_tag="DMSS"
+bioproject="PRJNA1525825"
+locus_tag="DMSS"             # Locus tag prefix
 
 # For prediction of metabolic capabilities
 # Refer to https://github.com/takaram/kofam_scan
@@ -46,7 +46,7 @@ parallel_path="/opt/anaconda3/envs/sayak/bin/parallel"         # Path to paralle
 # For phylogenetic inference:
 outgroups="GCF_000015785.2;GCF_006094295.1"     # What to keep as outgroup for generating rooted tree? Can enter multiple RefSeq IDs (separated by ;)
 # (Bacillus velezensis FZB42, Bacillus cereus ATCC 14579)
-type_strains="GCF_006088795.1;GCF_000009045.1"                  # Any type strain to include in the phylogenetic tree? Can enter multiple RefSeq IDs (separated by ;)
+type_strains="GCF_006088795.1;GCF_000009045.1"  # Any type strain to include in the phylogenetic tree? Can enter multiple RefSeq IDs (separated by ;)
 # (Bacillus subtilis subsp. subtilis NCIB 3610, Bacillus subtilis subsp. subtilis 168)
 
 ## -----------------------------------------------------------------------------------------------------------------------------------------------------------------
