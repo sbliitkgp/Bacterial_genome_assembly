@@ -1,6 +1,6 @@
 #!/bin/bash
 
-# Download all software packages mentioned in "Requirements.txt"
+# Download all software packages mentioned in "README.md"
 
 set -e
 
