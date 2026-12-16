@@ -2,6 +2,9 @@ Codes for calculating *dN-dS* metric for all protein-coding genes in the assembl
 
 ## Installation requirements and input files
 
+### Linux software required
+PRANK (https://ariloytynoja.github.io/prank-msa/docs/prank_installation.html; install globally)
+
 ### Python modules required
 numpy, math, biopython, scipy, itertools, pandas, argparse, os, concurrent.futures, multiprocessing, subprocess, tempfile, shutil, matplotlib, seaborn, re, matplotlib_venn, plotly, kaleido, ast, statsmodels
 
